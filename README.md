@@ -4,7 +4,7 @@
 
 Welcome to the Week 1 practice repository for beginner JavaScript coding. This folder contains small hands-on exercises and one assignment that reinforce basic programming concepts such as conditionals, loops, arrays, and functions.
 
-## Folder Structure 📁
+## Folder Structure 
 
 ```bash
 week-1/
@@ -20,7 +20,7 @@ week-1/
     └── assignment_1.js
 ```
 
-## Assignment Details 📝
+## Assignment Details 
 
 | Date | File | Description |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ week-1/
 | 19-Feb | `assignment_1.js` | Main assignment file for the 19-Feb challenge |
 
 
-## How to Run the Files ▶️
+## How to Run the Files 
 
 Use Node.js to execute the JavaScript files from the terminal.
 
@@ -57,7 +57,7 @@ cd week-1
 node 18-feb/hs3.js
 ```
 
-## Learning Outcomes 🎓
+## Learning Outcomes 
 
 - Understand basic JavaScript syntax and structure
 - Practice writing conditional logic and loops
@@ -65,7 +65,7 @@ node 18-feb/hs3.js
 - Learn how to organize practice files by date and topic
 - Build confidence running JavaScript code using Node.js
 
-## Notes for Beginners 💡
+## Notes for Beginners 
 
 - Start with `biggestofthree.js` and move through each file in order to follow the learning progression.
 - Use the terminal or command prompt to run each script and review the output.
